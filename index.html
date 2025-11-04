@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início | ONG Conexão Solidária</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuração do Inter Font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-gray-100 font-sans text-gray-800">
+
+    <!-- Cabeçalho e Navegação -->
+    <header class="bg-blue-600 text-white shadow-md">
+        <nav class="container mx-auto p-6 flex justify-between items-center">
+            <h1 class="text-3xl font-bold">
+                <a href="index.html">ONG Conexão Solidária</a>
+            </h1>
+            <ul class="flex space-x-6 text-lg">
+                <li><a href="index.html" class="font-semibold hover:underline">Início</a></li>
+                <li><a href="projetos.html" class="hover:underline">Projetos</a></li>
+                <li><a href="cadastro.html" class="hover:underline">Cadastro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="container mx-auto p-6 my-10">
+
+        <!-- Seção Hero -->
+        <section class="text-center bg-white p-10 rounded-lg shadow-lg mb-12">
+            <img 
+                src="https://placehold.co/1200x400/3b82f6/ffffff?text=Nossa+Missão" 
+                alt="Imagem de um grupo de voluntários felizes trabalhando juntos."
+                class="w-full h-auto rounded-md mb-6 object-cover"
+                onerror="this.src='https://placehold.co/1200x400/3b82f6/ffffff?text=Erro+ao+carregar+imagem'"
+            >
+            <h2 class="text-4xl font-bold text-blue-700 mb-4">Transformando Vidas, Um Gesto de Cada Vez</h2>
+            <p class="text-xl text-gray-700 mb-8">
+                Junte-se a nós na missão de levar esperança e apoio às comunidades que mais precisam.
+            </p>
+            <a href="projetos.html" class="bg-yellow-500 text-blue-900 font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-400 transition duration-300">
+                Conheça Nossos Projetos
+            </a>
+        </section>
+
+        <!-- Seção Sobre Nós -->
+        <section id="sobre" class="bg-white p-8 rounded-lg shadow-md mb-12">
+            <h2 class="text-3xl font-semibold text-gray-900 border-b-2 border-gray-200 pb-4 mb-6">Sobre Nossa Organização</h2>
+            <p class="text-lg leading-relaxed mb-4">
+                A "Conexão Solidária" é uma organização não governamental dedicada a criar um impacto positivo e duradouro. Nascemos da crença de que pequenas ações, quando somadas, podem gerar grandes transformações.
+            </p>
+            <p class="text-lg leading-relaxed">
+                Nossos pilares são a transparência, o comprometimento e a empatia. Atuamos em diversas frentes, desde a segurança alimentar até o apoio educacional, buscando sempre atender às necessidades mais urgentes de nossa comunidade.
+            </p>
+        </section>
+
+        <!-- Seção de Contato -->
+        <section id="contato" class="bg-gray-800 text-white p-8 rounded-lg shadow-md">
+            <h2 class="text-3xl font-semibold border-b-2 border-gray-600 pb-4 mb-6">Informações de Contato</h2>
+            <address class="not-italic text-lg space-y-4">
+                <p>
+                    <strong>E-mail:</strong> 
+                    <a href="mailto:contato@conexaosolidaria.org" class="text-blue-300 hover:underline">contato@conexaosolidaria.org</a>
+                </p>
+                <p>
+                    <strong>Telefone:</strong> 
+                    <a href="tel:+5511999998888" class="text-blue-300 hover:underline">(11) 99999-8888</a>
+                </p>
+                <p>
+                    <strong>Endereço:</strong><br>
+                    Rua da Esperança, 123 - Centro<br>
+                    São Paulo, SP - CEP 01000-000
+                </p>
+            </address>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-900 text-gray-400 text-center p-6 mt-12">
+        <p>&copy; 2025 ONG Conexão Solidária. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
